@@ -1,0 +1,3 @@
+/home/usr/git/pclvgl/v_8_2/lv_demo/build/CMakeFiles/LV_DEMO8_2.dir
+/home/usr/git/pclvgl/v_8_2/lv_demo/build/CMakeFiles/edit_cache.dir
+/home/usr/git/pclvgl/v_8_2/lv_demo/build/CMakeFiles/rebuild_cache.dir
