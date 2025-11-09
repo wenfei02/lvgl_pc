@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "sdl.h": "c",
+        "lvgl.h": "c",
+        "unistd.h": "c",
+        "dev_register.h": "c",
+        "gui_app.h": "c",
+        "sdl_register.h": "c"
+    }
+}
