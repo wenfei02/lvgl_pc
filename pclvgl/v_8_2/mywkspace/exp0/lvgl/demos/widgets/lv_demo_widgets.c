@@ -7,7 +7,7 @@
  *      INCLUDES
  *********************/
 #include "lv_demo_widgets.h"
-
+#define LV_USE_DEMO_WIDGETS 1
 #if LV_USE_DEMO_WIDGETS
 
 #if LV_MEM_CUSTOM == 0 && LV_MEM_SIZE < (38ul * 1024ul)

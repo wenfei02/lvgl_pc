@@ -1,0 +1,11 @@
+*.o
+*.obj
+
+*.elf
+*.bin
+*.hex
+*.out
+
+*.d
+*.map
+
